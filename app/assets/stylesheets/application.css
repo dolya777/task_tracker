@@ -8,3 +8,10 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+/* basic spacing tweaks over Pico */
+main.container { padding-top: 1rem; padding-bottom: 2rem; }
+table { width: 100%; }
+td, th { vertical-align: middle; }
+form > div { margin-bottom: .75rem; }
+nav ul { align-items: center; }

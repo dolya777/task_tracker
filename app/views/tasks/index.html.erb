@@ -1,20 +1,5 @@
 <h1>Tasks</h1>
 
-<p>
-  <%= link_to "New Task", new_task_path %>
-  |
-  <%= link_to "New Project", new_project_path %>
-  |
-  <%= link_to "Projects", projects_path %>
-  |
-  <%= link_to "All Tasks", tasks_path %>
-  |
-  <%= link_to "Standalone Tasks", tasks_path(only_standalone: true) %>
-  |
-  <%= link_to "Tasks by Project", projects_path %>
-  
-</p>
-
 <table>
   <thead>
     <tr>
@@ -38,9 +23,9 @@
             —
           <% end %>
         </td>
-        <td><%= link_to "Edit", edit_task_path(task) %></td>
-        <td><%= button_to "Complete", complete_task_path(task), method: :post, data: { turbo_confirm: "Mark as done? This will delete the task." } %></td>
-        <td><%= button_to "Destroy", task, method: :delete, data: { turbo_confirm: "Are you sure?" } %></td>
+        <td><%= link_to "Edit", edit_task_path(task), role: :button %></td>
+        <td><%= button_to "Complete", complete_task_path(task), method: :post, class: "contrast outline", data: { turbo_confirm: "Mark as done? This will delete the task." } %></td>
+        <td><%= button_to "Destroy", task, method: :delete, class: "secondary", data: { turbo_confirm: "Are you sure?" } %></td>
       </tr>
     <% end %>
   </tbody>

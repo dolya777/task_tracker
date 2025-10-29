@@ -20,10 +20,30 @@
 
     <%# Includes all stylesheet files in app/assets/stylesheets %>
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <link rel="stylesheet" href="https://unpkg.com/@picocss/pico@2.0.6/css/pico.min.css">
     <%= javascript_importmap_tags %>
   </head>
 
   <body>
-    <%= yield %>
+    <header class="container">
+      <nav>
+        <ul>
+          <li><strong>Task Tracker</strong></li>
+        </ul>
+        <ul>
+          <li><%= link_to "Tasks", tasks_path %></li>
+          <li><%= link_to "Projects", projects_path %></li>
+          <li><%= link_to "New Task", new_task_path, role: :button %></li>
+          <li><%= link_to "New Project", new_project_path, role: :button %></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <% if notice %>
+        <article role="alert"><%= notice %></article>
+      <% end %>
+      <%= yield %>
+    </main>
   </body>
 </html>
