@@ -1,0 +1,19 @@
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+/home/dolya/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251029-95879-vvg0l0 sitelibdir\=./.gem.20251029-95879-vvg0l0 clean
+
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251029-95879-vvg0l0 sitelibdir\=./.gem.20251029-95879-vvg0l0
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251029-95879-vvg0l0 sitelibdir\=./.gem.20251029-95879-vvg0l0 install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251029-95879-vvg0l0/debug
+
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251029-95879-vvg0l0 sitelibdir\=./.gem.20251029-95879-vvg0l0 clean

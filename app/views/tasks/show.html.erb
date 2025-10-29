@@ -1,0 +1,36 @@
+<p>
+  <strong>Title:</strong>
+  <%= @task.title %>
+</p>
+
+<p>
+  <strong>Description:</strong>
+  <%= @task.description %>
+</p>
+
+<p>
+  <strong>Project:</strong>
+  <%= @task.project&.name || "—" %>
+</p>
+
+<p>
+  <strong>Due date:</strong>
+  <%= @task.due_date&.to_s || "—" %>
+</p>
+
+<p>
+  <strong>Attachment:</strong>
+  <% if @task.attachment.attached? %>
+    <%= link_to @task.attachment.filename, rails_blob_path(@task.attachment, disposition: "attachment") %>
+  <% else %>
+    —
+  <% end %>
+</p>
+
+<p>
+  <%= link_to "Edit", edit_task_path(@task) %> |
+  <%= button_to "Complete", complete_task_path(@task), method: :post, data: { turbo_confirm: "Mark as done? This will delete the task." } %> |
+  <%= link_to "Back", tasks_path %>
+</p>
+
+

@@ -1,0 +1,28 @@
+<h1>Projects</h1>
+
+<p>
+  <%= link_to "New Project", new_project_path %> |
+  <%= link_to "All Tasks", tasks_path %>
+</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Tasks</th>
+      <th colspan="2"></th>
+    </tr>
+  </thead>
+  <tbody>
+    <% @projects.each do |project| %>
+      <tr>
+        <td><%= link_to project.name, project %></td>
+        <td><%= project.tasks.count %></td>
+        <td><%= link_to "Edit", edit_project_path(project) %></td>
+        <td><%= button_to "Destroy", project, method: :delete, data: { turbo_confirm: "Are you sure?" } %></td>
+      </tr>
+    <% end %>
+  </tbody>
+  </table>
+
+

@@ -1,0 +1,18 @@
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+/home/dolya/.rbenv/versions/3.2.2/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251029-95879-cxcvrl sitelibdir\=./.gem.20251029-95879-cxcvrl clean
+
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251029-95879-cxcvrl sitelibdir\=./.gem.20251029-95879-cxcvrl
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251029-95879-cxcvrl sitelibdir\=./.gem.20251029-95879-cxcvrl install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20251029-95879-cxcvrl/racc
+
+current directory: /home/dolya/Desktop/task_tracker/vendor/bundle/ruby/3.2.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251029-95879-cxcvrl sitelibdir\=./.gem.20251029-95879-cxcvrl clean

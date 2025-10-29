@@ -1,0 +1,43 @@
+<%= form_with(model: task) do |form| %>
+  <% if task.errors.any? %>
+    <div>
+      <h2><%= pluralize(task.errors.count, "error") %> prohibited this task from being saved:</h2>
+      <ul>
+        <% task.errors.each do |error| %>
+          <li><%= error.full_message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :title %><br>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :description %><br>
+    <%= form.text_area :description %>
+  </div>
+
+  <div>
+    <%= form.label :due_date %><br>
+    <%= form.date_field :due_date %>
+  </div>
+
+  <div>
+    <%= form.label :project_id, "Project (optional)" %><br>
+    <%= form.collection_select :project_id, Project.all, :id, :name, include_blank: true %>
+  </div>
+
+  <div>
+    <%= form.label :attachment %><br>
+    <%= form.file_field :attachment %>
+  </div>
+
+  <div>
+    <%= form.submit %>
+  </div>
+<% end %>
+
+
