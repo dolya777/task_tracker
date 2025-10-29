@@ -17,8 +17,8 @@ class Task < ApplicationRecord
 
   def destroy_empty_project
     return unless project_id.present?
-    project.reload
-    project.destroy if project.tasks.count == 0
+    return if project.nil? || project.destroyed?
+    project.destroy unless project.tasks.exists?
   end
 end
 
